@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* الأنيميشن السلس لظهور الصفحات */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Hide Next.js dev indicators / overlays */
+::shadow next-route-announcer,
+::shadow .next-dev-portal,
+::shadow .next-dev-indicator,
+next-route-announcer,
+.next-dev-portal,
+.next-dev-indicator,
+next-dev-portal,
+#next-dev-portal,
+html body > next-dev-portal,
+html body > .next-dev-portal,
+[data-nextjs-toast-wrapper],
+[data-nextjs-devtools],
+[data-nextjs-metrics],
+[data-nextjs-overlay] {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
