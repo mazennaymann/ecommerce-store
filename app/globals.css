@@ -21,10 +21,7 @@ body {
   animation: fadeIn 0.5s ease-out forwards;
 }
 
-/* Hide Next.js dev indicators / overlays */
-::shadow next-route-announcer,
-::shadow .next-dev-portal,
-::shadow .next-dev-indicator,
+
 next-route-announcer,
 .next-dev-portal,
 .next-dev-indicator,
