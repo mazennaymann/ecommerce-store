@@ -2,8 +2,8 @@
 
 import { useState, FormEvent } from "react";
 import Link from "next/link";
-import { useCart, CartItem } from "../context/cartcontext"; 
-import { supabase } from "../lib/supabase"; // 1. ربط قاعدة البيانات هنا
+import { useCart, CartItem } from "../../context/cartcontext";
+import { supabase } from "../../lib/supabase";
 
 export default function CheckoutPage() {
   const { cartItems, clearCart } = useCart(); 

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter, useParams } from "next/navigation";
-import { useCart } from "../../context/cartcontext";
+import { useCart } from "../../../context/cartcontext";
 
 export default function ProductPage() {
   const { addToCart } = useCart();

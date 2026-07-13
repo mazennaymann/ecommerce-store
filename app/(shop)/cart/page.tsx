@@ -1,6 +1,6 @@
 "use client";
 
-import { useCart, CartItem } from "../context/cartcontext"; // تم تعديل المسار ليكون متوافقاً
+import { useCart, CartItem } from "../../context/cartcontext";
 import Link from "next/link";
 
 export default function CartPage() {
